@@ -8,7 +8,7 @@ function Container({
   className?: string
 }) {
   return (
-    <div className={cn('mx-auto max-w-7xl px-8', className)}>{children}</div>
+    <div className={cn('mx-auto max-w-7xl px-4 sm:px-8', className)}>{children}</div>
   )
 }
 

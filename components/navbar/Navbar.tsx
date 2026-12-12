@@ -9,11 +9,13 @@ import NavSearch from './NavSearch'
 function Navbar() {
   return (
     <nav className="border-b">
-      <Container className="flex flex-col sm:flex-row sm:justify-between sm:items-center flex-wrap py-8">
+      <Container className="flex flex-wrap justify-between items-center gap-4 py-4 sm:py-8">
         <Logo />
-        <Suspense>
-          <NavSearch />
-        </Suspense>
+        <div className="order-last w-full sm:order-none sm:w-auto sm:flex-1 sm:flex sm:justify-center">
+          <Suspense>
+            <NavSearch />
+          </Suspense>
+        </div>
         <div className="flex gap-4 items-center">
           <CartButton />
           <DarkMode />

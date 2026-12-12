@@ -27,7 +27,7 @@ async function SingleProductPage({
       <BreadCrumbs name={product.name} />
       <div className="mt-6 grid gap-y-8 lg:grid-cols-2 lg:gap-x-16">
         {/*IMAGE FIRST COL*/}
-        <div className="relative h-full">
+        <div className="relative h-80 sm:h-96 lg:h-full">
           <Image
             src={image}
             alt={name}
@@ -39,7 +39,7 @@ async function SingleProductPage({
         </div>
         {/*PRODUCT INFO SECOND COL*/}
         <div>
-          <div className="flex gap-x-8 items-center">
+          <div className="flex flex-wrap gap-x-8 gap-y-2 items-center">
             <h1 className="capitalize text-3xl font-bold">{name}</h1>
             <div className="flex items-center gap-x-2">
               <FavoriteToggleButton productId={id} />
